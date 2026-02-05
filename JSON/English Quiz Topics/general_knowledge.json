@@ -1,0 +1,236 @@
+[
+  {
+    "title": "What Is The Largest Ocean On Earth",
+    "answer_1": "Atlantic Ocean",
+    "answer_2": "Indian Ocean",
+    "answer_3": "Pacific Ocean",
+    "answer_4": "Arctic Ocean",
+    "right_answer": "Pacific Ocean"
+  },
+  {
+    "title": "How Many Continents Are There",
+    "answer_1": "5",
+    "answer_2": "6",
+    "answer_3": "7",
+    "answer_4": "8",
+    "right_answer": "7"
+  },
+  {
+    "title": "Which Planet Is Known As The Red Planet",
+    "answer_1": "Venus",
+    "answer_2": "Mars",
+    "answer_3": "Jupiter",
+    "answer_4": "Saturn",
+    "right_answer": "Mars"
+  },
+  {
+    "title": "What Do Bees Produce",
+    "answer_1": "Milk",
+    "answer_2": "Wax",
+    "answer_3": "Honey",
+    "answer_4": "Oil",
+    "right_answer": "Honey"
+  },
+  {
+    "title": "Which Animal Is Known As The King Of The Jungle",
+    "answer_1": "Tiger",
+    "answer_2": "Elephant",
+    "answer_3": "Lion",
+    "answer_4": "Leopard",
+    "right_answer": "Lion"
+  },
+  {
+    "title": "How Many Days Are In A Leap Year",
+    "answer_1": "364",
+    "answer_2": "365",
+    "answer_3": "366",
+    "answer_4": "367",
+    "right_answer": "366"
+  },
+  {
+    "title": "Which Gas Do Humans Need To Breathe",
+    "answer_1": "Carbon Dioxide",
+    "answer_2": "Oxygen",
+    "answer_3": "Nitrogen",
+    "answer_4": "Hydrogen",
+    "right_answer": "Oxygen"
+  },
+  {
+    "title": "What Is The Fastest Land Animal",
+    "answer_1": "Lion",
+    "answer_2": "Horse",
+    "answer_3": "Cheetah",
+    "answer_4": "Tiger",
+    "right_answer": "Cheetah"
+  },
+  {
+    "title": "Which Shape Has Three Sides",
+    "answer_1": "Square",
+    "answer_2": "Circle",
+    "answer_3": "Triangle",
+    "answer_4": "Rectangle",
+    "right_answer": "Triangle"
+  },
+  {
+    "title": "What Is The Opposite Of Hot",
+    "answer_1": "Warm",
+    "answer_2": "Cold",
+    "answer_3": "Dry",
+    "answer_4": "Soft",
+    "right_answer": "Cold"
+  },
+
+  {
+    "title": "Which Season Comes After Summer",
+    "answer_1": "Spring",
+    "answer_2": "Autumn",
+    "answer_3": "Winter",
+    "answer_4": "Rainy",
+    "right_answer": "Autumn"
+  },
+  {
+    "title": "What Color Are Bananas When Ripe",
+    "answer_1": "Green",
+    "answer_2": "Red",
+    "answer_3": "Yellow",
+    "answer_4": "Purple",
+    "right_answer": "Yellow"
+  },
+  {
+    "title": "Which Tool Is Used To Write On A Board",
+    "answer_1": "Pen",
+    "answer_2": "Chalk",
+    "answer_3": "Brush",
+    "answer_4": "Marker",
+    "right_answer": "Chalk"
+  },
+  {
+    "title": "What Is The Main Source Of Light On Earth",
+    "answer_1": "Moon",
+    "answer_2": "Stars",
+    "answer_3": "Sun",
+    "answer_4": "Fire",
+    "right_answer": "Sun"
+  },
+  {
+    "title": "How Many Hours Are In A Day",
+    "answer_1": "12",
+    "answer_2": "18",
+    "answer_3": "24",
+    "answer_4": "36",
+    "right_answer": "24"
+  },
+  {
+    "title": "Which Fruit Is Red And Has Seeds Outside",
+    "answer_1": "Apple",
+    "answer_2": "Strawberry",
+    "answer_3": "Cherry",
+    "answer_4": "Watermelon",
+    "right_answer": "Strawberry"
+  },
+  {
+    "title": "What Is Water Made Of",
+    "answer_1": "Oxygen Only",
+    "answer_2": "Hydrogen Only",
+    "answer_3": "Hydrogen And Oxygen",
+    "answer_4": "Carbon And Oxygen",
+    "right_answer": "Hydrogen And Oxygen"
+  },
+  {
+    "title": "Which Day Comes After Friday",
+    "answer_1": "Thursday",
+    "answer_2": "Saturday",
+    "answer_3": "Sunday",
+    "answer_4": "Monday",
+    "right_answer": "Saturday"
+  },
+  {
+    "title": "What Is Used To Tell Time",
+    "answer_1": "Ruler",
+    "answer_2": "Clock",
+    "answer_3": "Compass",
+    "answer_4": "Scale",
+    "right_answer": "Clock"
+  },
+  {
+    "title": "Which Part Of The Body Is Used To See",
+    "answer_1": "Ear",
+    "answer_2": "Nose",
+    "answer_3": "Eye",
+    "answer_4": "Hand",
+    "right_answer": "Eye"
+  },
+
+  {
+    "title": "Which Month Has 28 Or 29 Days",
+    "answer_1": "January",
+    "answer_2": "February",
+    "answer_3": "March",
+    "answer_4": "April",
+    "right_answer": "February"
+  },
+  {
+    "title": "Which Animal Lives In Water",
+    "answer_1": "Dog",
+    "answer_2": "Cat",
+    "answer_3": "Fish",
+    "answer_4": "Horse",
+    "right_answer": "Fish"
+  },
+  {
+    "title": "What Is The Color Of The Sky",
+    "answer_1": "Green",
+    "answer_2": "Blue",
+    "answer_3": "Red",
+    "answer_4": "Black",
+    "right_answer": "Blue"
+  },
+  {
+    "title": "Which Object Is Used To Cut Paper",
+    "answer_1": "Spoon",
+    "answer_2": "Knife",
+    "answer_3": "Scissors",
+    "answer_4": "Fork",
+    "right_answer": "Scissors"
+  },
+  {
+    "title": "How Many Letters Are In The English Alphabet",
+    "answer_1": "24",
+    "answer_2": "25",
+    "answer_3": "26",
+    "answer_4": "27",
+    "right_answer": "26"
+  },
+  {
+    "title": "Which Animal Is Known For Its Long Neck",
+    "answer_1": "Elephant",
+    "answer_2": "Giraffe",
+    "answer_3": "Zebra",
+    "answer_4": "Camel",
+    "right_answer": "Giraffe"
+  },
+  {
+    "title": "What Is The Color Of Milk",
+    "answer_1": "Yellow",
+    "answer_2": "White",
+    "answer_3": "Brown",
+    "answer_4": "Pink",
+    "right_answer": "White"
+  },
+  {
+    "title": "Which Sense Is Used To Hear",
+    "answer_1": "Sight",
+    "answer_2": "Touch",
+    "answer_3": "Hearing",
+    "answer_4": "Taste",
+    "right_answer": "Hearing"
+  },
+  {
+    "title": "What Do You Use To Drink Water",
+    "answer_1": "Plate",
+    "answer_2": "Cup",
+    "answer_3": "Fork",
+    "answer_4": "Knife",
+    "right_answer": "Cup"
+  }
+]

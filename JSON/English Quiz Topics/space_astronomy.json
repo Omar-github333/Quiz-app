@@ -1,0 +1,33 @@
+[
+  { "title": "Which Planet Has The Most Moons", "answer_1": "Earth", "answer_2": "Mars", "answer_3": "Jupiter", "answer_4": "Venus", "right_answer": "Jupiter" },
+  { "title": "What Is The Name Of Our Galaxy", "answer_1": "Andromeda", "answer_2": "Milky Way", "answer_3": "Whirlpool", "answer_4": "Sombrero", "right_answer": "Milky Way" },
+  { "title": "Which Planet Is Closest To The Sun", "answer_1": "Venus", "answer_2": "Mercury", "answer_3": "Earth", "answer_4": "Mars", "right_answer": "Mercury" },
+  { "title": "What Causes Day And Night On Earth", "answer_1": "Earth Rotation", "answer_2": "Earth Revolution", "answer_3": "Moon Movement", "answer_4": "Sun Rotation", "right_answer": "Earth Rotation" },
+  { "title": "Which Planet Is Known For Its Rings", "answer_1": "Jupiter", "answer_2": "Uranus", "answer_3": "Saturn", "answer_4": "Neptune", "right_answer": "Saturn" },
+  { "title": "What Is A Shooting Star Actually Called", "answer_1": "Comet", "answer_2": "Asteroid", "answer_3": "Meteor", "answer_4": "Planet", "right_answer": "Meteor" },
+  { "title": "Which Planet Is Known As Earth’s Twin", "answer_1": "Mars", "answer_2": "Venus", "answer_3": "Mercury", "answer_4": "Neptune", "right_answer": "Venus" },
+  { "title": "What Is The Hottest Planet In Our Solar System", "answer_1": "Mercury", "answer_2": "Venus", "answer_3": "Mars", "answer_4": "Jupiter", "right_answer": "Venus" },
+  { "title": "Which Force Keeps Planets In Orbit", "answer_1": "Magnetism", "answer_2": "Gravity", "answer_3": "Friction", "answer_4": "Pressure", "right_answer": "Gravity" },
+  { "title": "Which Planet Has The Great Red Spot", "answer_1": "Mars", "answer_2": "Jupiter", "answer_3": "Saturn", "answer_4": "Neptune", "right_answer": "Jupiter" },
+
+  { "title": "What Is The Sun Mainly Made Of", "answer_1": "Oxygen", "answer_2": "Carbon", "answer_3": "Hydrogen", "answer_4": "Iron", "right_answer": "Hydrogen" },
+  { "title": "Which Planet Has The Strongest Gravity", "answer_1": "Earth", "answer_2": "Saturn", "answer_3": "Jupiter", "answer_4": "Neptune", "right_answer": "Jupiter" },
+  { "title": "What Is The Name Of Earth’s Natural Satellite", "answer_1": "Mars", "answer_2": "Moon", "answer_3": "Phobos", "answer_4": "Titan", "right_answer": "Moon" },
+  { "title": "Which Planet Is Tilted On Its Side", "answer_1": "Uranus", "answer_2": "Neptune", "answer_3": "Saturn", "answer_4": "Mars", "right_answer": "Uranus" },
+  { "title": "What Do We Call A Large Group Of Stars", "answer_1": "Galaxy", "answer_2": "Nebula", "answer_3": "Comet", "answer_4": "Asteroid", "right_answer": "Galaxy" },
+  { "title": "Which Planet Is Known For Strong Winds", "answer_1": "Mars", "answer_2": "Neptune", "answer_3": "Earth", "answer_4": "Venus", "right_answer": "Neptune" },
+  { "title": "What Is A Comet Made Of Mostly", "answer_1": "Rock Only", "answer_2": "Ice And Dust", "answer_3": "Gas Only", "answer_4": "Metal", "right_answer": "Ice And Dust" },
+  { "title": "Which Planet Has The Longest Day", "answer_1": "Earth", "answer_2": "Venus", "answer_3": "Mars", "answer_4": "Mercury", "right_answer": "Venus" },
+  { "title": "What Is The Outer Layer Of The Sun Called", "answer_1": "Core", "answer_2": "Mantle", "answer_3": "Corona", "answer_4": "Surface", "right_answer": "Corona" },
+  { "title": "Which Planet Is Farthest From The Sun", "answer_1": "Uranus", "answer_2": "Neptune", "answer_3": "Saturn", "answer_4": "Pluto", "right_answer": "Neptune" },
+
+  { "title": "What Is The Study Of Space Called", "answer_1": "Astrology", "answer_2": "Astronomy", "answer_3": "Geology", "answer_4": "Biology", "right_answer": "Astronomy" },
+  { "title": "Which Planet Has The Largest Volcano", "answer_1": "Earth", "answer_2": "Mars", "answer_3": "Venus", "answer_4": "Jupiter", "right_answer": "Mars" },
+  { "title": "What Protects Earth From Harmful Solar Radiation", "answer_1": "Ozone Layer", "answer_2": "Clouds", "answer_3": "Gravity", "answer_4": "Magnetic Core", "right_answer": "Ozone Layer" },
+  { "title": "Which Planet Has Seasons Similar To Earth", "answer_1": "Venus", "answer_2": "Mars", "answer_3": "Mercury", "answer_4": "Jupiter", "right_answer": "Mars" },
+  { "title": "What Happens When The Moon Blocks The Sun", "answer_1": "Lunar Eclipse", "answer_2": "Solar Eclipse", "answer_3": "Full Moon", "answer_4": "New Moon", "right_answer": "Solar Eclipse" },
+  { "title": "Which Planet Is Known As The Morning Star", "answer_1": "Mars", "answer_2": "Venus", "answer_3": "Mercury", "answer_4": "Saturn", "right_answer": "Venus" },
+  { "title": "What Is The Coldest Planet", "answer_1": "Neptune", "answer_2": "Uranus", "answer_3": "Mars", "answer_4": "Saturn", "right_answer": "Uranus" },
+  { "title": "Which Body Causes Ocean Tides", "answer_1": "Sun", "answer_2": "Moon", "answer_3": "Mars", "answer_4": "Wind", "right_answer": "Moon" },
+  { "title": "What Is Pluto Classified As", "answer_1": "Planet", "answer_2": "Dwarf Planet", "answer_3": "Moon", "answer_4": "Asteroid", "right_answer": "Dwarf Planet" }
+]

@@ -1,0 +1,33 @@
+[
+  { "title": "What Is The Capital Of France", "answer_1": "Rome", "answer_2": "Madrid", "answer_3": "Paris", "answer_4": "Berlin", "right_answer": "Paris" },
+  { "title": "What Is The Capital Of Egypt", "answer_1": "Alexandria", "answer_2": "Cairo", "answer_3": "Giza", "answer_4": "Luxor", "right_answer": "Cairo" },
+  { "title": "What Is The Capital Of Japan", "answer_1": "Kyoto", "answer_2": "Osaka", "answer_3": "Tokyo", "answer_4": "Hiroshima", "right_answer": "Tokyo" },
+  { "title": "What Is The Capital Of Germany", "answer_1": "Munich", "answer_2": "Hamburg", "answer_3": "Berlin", "answer_4": "Frankfurt", "right_answer": "Berlin" },
+  { "title": "What Is The Capital Of Italy", "answer_1": "Venice", "answer_2": "Milan", "answer_3": "Rome", "answer_4": "Naples", "right_answer": "Rome" },
+  { "title": "What Is The Capital Of Spain", "answer_1": "Barcelona", "answer_2": "Madrid", "answer_3": "Valencia", "answer_4": "Seville", "right_answer": "Madrid" },
+  { "title": "What Is The Capital Of Canada", "answer_1": "Toronto", "answer_2": "Vancouver", "answer_3": "Ottawa", "answer_4": "Montreal", "right_answer": "Ottawa" },
+  { "title": "What Is The Capital Of Brazil", "answer_1": "Rio de Janeiro", "answer_2": "São Paulo", "answer_3": "Brasília", "answer_4": "Salvador", "right_answer": "Brasília" },
+  { "title": "What Is The Capital Of Australia", "answer_1": "Sydney", "answer_2": "Melbourne", "answer_3": "Canberra", "answer_4": "Perth", "right_answer": "Canberra" },
+  { "title": "What Is The Capital Of Russia", "answer_1": "Saint Petersburg", "answer_2": "Moscow", "answer_3": "Kazan", "answer_4": "Sochi", "right_answer": "Moscow" },
+
+  { "title": "What Is The Capital Of China", "answer_1": "Shanghai", "answer_2": "Beijing", "answer_3": "Hong Kong", "answer_4": "Guangzhou", "right_answer": "Beijing" },
+  { "title": "What Is The Capital Of USA", "answer_1": "New York", "answer_2": "Los Angeles", "answer_3": "Washington D.C.", "answer_4": "Chicago", "right_answer": "Washington D.C." },
+  { "title": "What Is The Capital Of UK", "answer_1": "Manchester", "answer_2": "Birmingham", "answer_3": "London", "answer_4": "Liverpool", "right_answer": "London" },
+  { "title": "What Is The Capital Of Turkey", "answer_1": "Istanbul", "answer_2": "Ankara", "answer_3": "Izmir", "answer_4": "Antalya", "right_answer": "Ankara" },
+  { "title": "What Is The Capital Of Greece", "answer_1": "Athens", "answer_2": "Sparta", "answer_3": "Thessaloniki", "answer_4": "Crete", "right_answer": "Athens" },
+  { "title": "What Is The Capital Of Saudi Arabia", "answer_1": "Jeddah", "answer_2": "Mecca", "answer_3": "Riyadh", "answer_4": "Medina", "right_answer": "Riyadh" },
+  { "title": "What Is The Capital Of UAE", "answer_1": "Dubai", "answer_2": "Sharjah", "answer_3": "Abu Dhabi", "answer_4": "Ajman", "right_answer": "Abu Dhabi" },
+  { "title": "What Is The Capital Of Morocco", "answer_1": "Casablanca", "answer_2": "Marrakesh", "answer_3": "Rabat", "answer_4": "Fez", "right_answer": "Rabat" },
+  { "title": "What Is The Capital Of Algeria", "answer_1": "Oran", "answer_2": "Algiers", "answer_3": "Constantine", "answer_4": "Annaba", "right_answer": "Algiers" },
+  { "title": "What Is The Capital Of Tunisia", "answer_1": "Sfax", "answer_2": "Sousse", "answer_3": "Tunis", "answer_4": "Bizerte", "right_answer": "Tunis" },
+
+  { "title": "What Is The Capital Of Kenya", "answer_1": "Mombasa", "answer_2": "Nairobi", "answer_3": "Kisumu", "answer_4": "Nakuru", "right_answer": "Nairobi" },
+  { "title": "What Is The Capital Of Nigeria", "answer_1": "Lagos", "answer_2": "Abuja", "answer_3": "Ibadan", "answer_4": "Benin City", "right_answer": "Abuja" },
+  { "title": "What Is The Capital Of Argentina", "answer_1": "Cordoba", "answer_2": "Rosario", "answer_3": "Buenos Aires", "answer_4": "Mendoza", "right_answer": "Buenos Aires" },
+  { "title": "What Is The Capital Of Mexico", "answer_1": "Cancun", "answer_2": "Guadalajara", "answer_3": "Mexico City", "answer_4": "Monterrey", "right_answer": "Mexico City" },
+  { "title": "What Is The Capital Of South Africa", "answer_1": "Cape Town", "answer_2": "Pretoria", "answer_3": "Durban", "answer_4": "Johannesburg", "right_answer": "Pretoria" },
+  { "title": "What Is The Capital Of South Korea", "answer_1": "Busan", "answer_2": "Incheon", "answer_3": "Seoul", "answer_4": "Daegu", "right_answer": "Seoul" },
+  { "title": "What Is The Capital Of India", "answer_1": "Mumbai", "answer_2": "New Delhi", "answer_3": "Bangalore", "answer_4": "Chennai", "right_answer": "New Delhi" },
+  { "title": "What Is The Capital Of Norway", "answer_1": "Bergen", "answer_2": "Oslo", "answer_3": "Stockholm", "answer_4": "Helsinki", "right_answer": "Oslo" },
+  { "title": "What Is The Capital Of Sweden", "answer_1": "Gothenburg", "answer_2": "Malmo", "answer_3": "Stockholm", "answer_4": "Uppsala", "right_answer": "Stockholm" }
+]

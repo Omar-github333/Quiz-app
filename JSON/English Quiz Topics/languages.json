@@ -1,0 +1,33 @@
+[
+  { "title": "Which Language Has The Most Native Speakers", "answer_1": "English", "answer_2": "Spanish", "answer_3": "Mandarin Chinese", "answer_4": "Arabic", "right_answer": "Mandarin Chinese" },
+  { "title": "Which Language Is Written From Right To Left", "answer_1": "English", "answer_2": "French", "answer_3": "Arabic", "answer_4": "Spanish", "right_answer": "Arabic" },
+  { "title": "Which Country Has Portuguese As Official Language", "answer_1": "Spain", "answer_2": "Brazil", "answer_3": "Italy", "answer_4": "Mexico", "right_answer": "Brazil" },
+  { "title": "Which Language Uses Cyrillic Alphabet", "answer_1": "German", "answer_2": "Russian", "answer_3": "Spanish", "answer_4": "Italian", "right_answer": "Russian" },
+  { "title": "Which Language Is Spoken In Japan", "answer_1": "Chinese", "answer_2": "Korean", "answer_3": "Japanese", "answer_4": "Thai", "right_answer": "Japanese" },
+  { "title": "Which Language Is Known As Romance Language", "answer_1": "German", "answer_2": "Arabic", "answer_3": "French", "answer_4": "Russian", "right_answer": "French" },
+  { "title": "Which Language Has Accents Like é and à", "answer_1": "English", "answer_2": "French", "answer_3": "Arabic", "answer_4": "Chinese", "right_answer": "French" },
+  { "title": "Which Language Is Official In Egypt", "answer_1": "English", "answer_2": "Arabic", "answer_3": "French", "answer_4": "Turkish", "right_answer": "Arabic" },
+  { "title": "Which Language Uses Characters Instead Of Letters", "answer_1": "Spanish", "answer_2": "Chinese", "answer_3": "Italian", "answer_4": "German", "right_answer": "Chinese" },
+  { "title": "Which Language Is Closely Related To Spanish", "answer_1": "German", "answer_2": "French", "answer_3": "Portuguese", "answer_4": "Arabic", "right_answer": "Portuguese" },
+
+  { "title": "Which Country Speaks Hindi", "answer_1": "Pakistan", "answer_2": "India", "answer_3": "Nepal", "answer_4": "Sri Lanka", "right_answer": "India" },
+  { "title": "Which Language Has Umlaut Letters", "answer_1": "French", "answer_2": "German", "answer_3": "Italian", "answer_4": "Spanish", "right_answer": "German" },
+  { "title": "Which Language Is Spoken In Iran", "answer_1": "Arabic", "answer_2": "Persian", "answer_3": "Turkish", "answer_4": "Urdu", "right_answer": "Persian" },
+  { "title": "Which Language Is Used In Brazil", "answer_1": "Spanish", "answer_2": "Portuguese", "answer_3": "French", "answer_4": "English", "right_answer": "Portuguese" },
+  { "title": "Which Language Uses The Latin Alphabet", "answer_1": "Arabic", "answer_2": "Russian", "answer_3": "English", "answer_4": "Chinese", "right_answer": "English" },
+  { "title": "Which Language Is Spoken In South Korea", "answer_1": "Japanese", "answer_2": "Chinese", "answer_3": "Korean", "answer_4": "Thai", "right_answer": "Korean" },
+  { "title": "Which Language Has The Word Bonjour", "answer_1": "Italian", "answer_2": "French", "answer_3": "Spanish", "answer_4": "German", "right_answer": "French" },
+  { "title": "Which Language Is Spoken In Turkey", "answer_1": "Arabic", "answer_2": "Greek", "answer_3": "Turkish", "answer_4": "Persian", "right_answer": "Turkish" },
+  { "title": "Which Language Has The Word Gracias", "answer_1": "French", "answer_2": "Spanish", "answer_3": "Italian", "answer_4": "Portuguese", "right_answer": "Spanish" },
+  { "title": "Which Language Is Spoken In Germany", "answer_1": "Dutch", "answer_2": "German", "answer_3": "English", "answer_4": "Swedish", "right_answer": "German" },
+
+  { "title": "Which Language Is Most Used Online", "answer_1": "Spanish", "answer_2": "English", "answer_3": "Chinese", "answer_4": "Arabic", "right_answer": "English" },
+  { "title": "Which Language Is Spoken In Mexico", "answer_1": "Portuguese", "answer_2": "Spanish", "answer_3": "French", "answer_4": "English", "right_answer": "Spanish" },
+  { "title": "Which Language Is Spoken In Italy", "answer_1": "French", "answer_2": "Spanish", "answer_3": "Italian", "answer_4": "German", "right_answer": "Italian" },
+  { "title": "Which Language Is Spoken In Russia", "answer_1": "Ukrainian", "answer_2": "Polish", "answer_3": "Russian", "answer_4": "Finnish", "right_answer": "Russian" },
+  { "title": "Which Language Has The Alphabet Hangul", "answer_1": "Japanese", "answer_2": "Chinese", "answer_3": "Korean", "answer_4": "Thai", "right_answer": "Korean" },
+  { "title": "Which Language Is Spoken In Canada Alongside English", "answer_1": "Spanish", "answer_2": "French", "answer_3": "German", "answer_4": "Italian", "right_answer": "French" },
+  { "title": "Which Language Is Spoken In Argentina", "answer_1": "Portuguese", "answer_2": "Spanish", "answer_3": "Italian", "answer_4": "French", "right_answer": "Spanish" },
+  { "title": "Which Language Uses The Word Danke", "answer_1": "French", "answer_2": "German", "answer_3": "Dutch", "answer_4": "Swedish", "right_answer": "German" },
+  { "title": "Which Language Is Spoken In China", "answer_1": "Cantonese", "answer_2": "Mandarin", "answer_3": "Korean", "answer_4": "Thai", "right_answer": "Mandarin" }
+]

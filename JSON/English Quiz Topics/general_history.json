@@ -1,0 +1,33 @@
+[
+  { "title": "What Is History Mainly About", "answer_1": "Future Events", "answer_2": "Past Events", "answer_3": "Science Only", "answer_4": "Technology Only", "right_answer": "Past Events" },
+  { "title": "Who Was The First President Of USA", "answer_1": "Abraham Lincoln", "answer_2": "George Washington", "answer_3": "Thomas Jefferson", "answer_4": "John Adams", "right_answer": "George Washington" },
+  { "title": "What Was The Ancient Egyptian Writing System", "answer_1": "Alphabet", "answer_2": "Hieroglyphics", "answer_3": "Latin", "answer_4": "Cuneiform", "right_answer": "Hieroglyphics" },
+  { "title": "Which Civilization Built The Pyramids", "answer_1": "Roman", "answer_2": "Greek", "answer_3": "Egyptian", "answer_4": "Persian", "right_answer": "Egyptian" },
+  { "title": "What Was The Middle Ages Also Called", "answer_1": "Modern Age", "answer_2": "Dark Ages", "answer_3": "Future Age", "answer_4": "Digital Age", "right_answer": "Dark Ages" },
+  { "title": "Who Discovered America In 1492", "answer_1": "Marco Polo", "answer_2": "Christopher Columbus", "answer_3": "Magellan", "answer_4": "Vasco da Gama", "right_answer": "Christopher Columbus" },
+  { "title": "Which Empire Built The Colosseum", "answer_1": "Greek", "answer_2": "Roman", "answer_3": "Egyptian", "answer_4": "Ottoman", "right_answer": "Roman" },
+  { "title": "What Invention Changed Communication", "answer_1": "Wheel", "answer_2": "Printing Press", "answer_3": "Compass", "answer_4": "Steam Engine", "right_answer": "Printing Press" },
+  { "title": "Who Was Known As The Father Of History", "answer_1": "Plato", "answer_2": "Aristotle", "answer_3": "Herodotus", "answer_4": "Socrates", "right_answer": "Herodotus" },
+  { "title": "Which War Ended In 1945", "answer_1": "World War I", "answer_2": "World War II", "answer_3": "Cold War", "answer_4": "Civil War", "right_answer": "World War II" },
+
+  { "title": "What Was The Cold War", "answer_1": "Direct Fighting", "answer_2": "Political Tension", "answer_3": "Civil War", "answer_4": "Religious War", "right_answer": "Political Tension" },
+  { "title": "Which Civilization Used Democracy First", "answer_1": "Roman", "answer_2": "Greek", "answer_3": "Egyptian", "answer_4": "Persian", "right_answer": "Greek" },
+  { "title": "Who Was Napoleon Bonaparte", "answer_1": "Scientist", "answer_2": "French Leader", "answer_3": "Artist", "answer_4": "Explorer", "right_answer": "French Leader" },
+  { "title": "What Was The Renaissance", "answer_1": "War Period", "answer_2": "Cultural Revival", "answer_3": "Economic Crisis", "answer_4": "Religious Conflict", "right_answer": "Cultural Revival" },
+  { "title": "Which Empire Ruled Constantinople", "answer_1": "Roman", "answer_2": "Byzantine", "answer_3": "Persian", "answer_4": "Greek", "right_answer": "Byzantine" },
+  { "title": "Who Was Cleopatra", "answer_1": "Roman Queen", "answer_2": "Egyptian Queen", "answer_3": "Greek Goddess", "answer_4": "Persian Leader", "right_answer": "Egyptian Queen" },
+  { "title": "What Is An Ancient Civilization", "answer_1": "Modern Society", "answer_2": "Early Human Society", "answer_3": "Future Society", "answer_4": "Digital Culture", "right_answer": "Early Human Society" },
+  { "title": "Which Empire Was Known For Roads", "answer_1": "Greek", "answer_2": "Roman", "answer_3": "Egyptian", "answer_4": "Chinese", "right_answer": "Roman" },
+  { "title": "What Was Feudalism", "answer_1": "Economic System", "answer_2": "Political System", "answer_3": "Social System", "answer_4": "Religious System", "right_answer": "Social System" },
+  { "title": "Which Civilization Built Machu Picchu", "answer_1": "Aztec", "answer_2": "Inca", "answer_3": "Maya", "answer_4": "Olmec", "right_answer": "Inca" },
+
+  { "title": "Who Was Julius Caesar", "answer_1": "Greek Philosopher", "answer_2": "Roman Leader", "answer_3": "Egyptian King", "answer_4": "Persian Emperor", "right_answer": "Roman Leader" },
+  { "title": "What Is Archaeology", "answer_1": "Study Of Future", "answer_2": "Study Of Past Remains", "answer_3": "Study Of Space", "answer_4": "Study Of Language", "right_answer": "Study Of Past Remains" },
+  { "title": "Which Civilization Built The Great Wall", "answer_1": "Japanese", "answer_2": "Chinese", "answer_3": "Mongol", "answer_4": "Indian", "right_answer": "Chinese" },
+  { "title": "What Was The Industrial Revolution", "answer_1": "Political Change", "answer_2": "Economic And Industrial Change", "answer_3": "Religious Movement", "answer_4": "Military War", "right_answer": "Economic And Industrial Change" },
+  { "title": "Who Was Genghis Khan", "answer_1": "Chinese Emperor", "answer_2": "Mongol Leader", "answer_3": "Roman General", "answer_4": "Persian King", "right_answer": "Mongol Leader" },
+  { "title": "What Is A Historical Source", "answer_1": "Opinion", "answer_2": "Evidence From Past", "answer_3": "Prediction", "answer_4": "Myth Only", "right_answer": "Evidence From Past" },
+  { "title": "Which Era Came After The Middle Ages", "answer_1": "Ancient Age", "answer_2": "Modern Age", "answer_3": "Stone Age", "answer_4": "Bronze Age", "right_answer": "Modern Age" },
+  { "title": "What Was The Ottoman Empire", "answer_1": "European Kingdom", "answer_2": "Islamic Empire", "answer_3": "Asian Tribe", "answer_4": "African State", "right_answer": "Islamic Empire" },
+  { "title": "Why Do We Study History", "answer_1": "Memorize Dates", "answer_2": "Understand Past And Learn", "answer_3": "Predict Exact Future", "answer_4": "Entertainment Only", "right_answer": "Understand Past And Learn" }
+]

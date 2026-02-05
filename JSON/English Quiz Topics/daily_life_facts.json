@@ -1,0 +1,33 @@
+[
+  { "title": "Why Do We Need Sleep", "answer_1": "To Save Energy Only", "answer_2": "To Rest The Brain And Body", "answer_3": "To Eat Less Food", "answer_4": "To Dream Only", "right_answer": "To Rest The Brain And Body" },
+  { "title": "Which Habit Improves Memory", "answer_1": "Skipping Meals", "answer_2": "Regular Sleep", "answer_3": "Watching TV All Day", "answer_4": "Avoiding Reading", "right_answer": "Regular Sleep" },
+  { "title": "What Helps Reduce Stress", "answer_1": "Overthinking", "answer_2": "Exercise", "answer_3": "Lack Of Sleep", "answer_4": "Fast Food", "right_answer": "Exercise" },
+  { "title": "Why Is Drinking Water Important", "answer_1": "Increase Weight", "answer_2": "Improve Digestion", "answer_3": "Reduce Oxygen", "answer_4": "Stop Hunger", "right_answer": "Improve Digestion" },
+  { "title": "Which Habit Saves Money", "answer_1": "Impulse Buying", "answer_2": "Budget Planning", "answer_3": "Ignoring Expenses", "answer_4": "Daily Shopping", "right_answer": "Budget Planning" },
+  { "title": "What Improves Focus", "answer_1": "Multitasking", "answer_2": "Clear Goals", "answer_3": "Noise", "answer_4": "Procrastination", "right_answer": "Clear Goals" },
+  { "title": "Which Habit Improves Health", "answer_1": "Late Sleeping", "answer_2": "Balanced Diet", "answer_3": "Skipping Breakfast", "answer_4": "No Exercise", "right_answer": "Balanced Diet" },
+  { "title": "Why Do People Stretch After Waking Up", "answer_1": "Habit Only", "answer_2": "Increase Blood Flow", "answer_3": "Lose Weight", "answer_4": "Wake Faster", "right_answer": "Increase Blood Flow" },
+  { "title": "Which Improves Productivity", "answer_1": "Clear Schedule", "answer_2": "Random Tasks", "answer_3": "No Breaks", "answer_4": "Late Work", "right_answer": "Clear Schedule" },
+  { "title": "What Helps Build Good Habits", "answer_1": "Consistency", "answer_2": "Luck", "answer_3": "Pressure", "answer_4": "Stress", "right_answer": "Consistency" },
+
+  { "title": "Why Is Breakfast Important", "answer_1": "Adds Fat", "answer_2": "Boosts Energy", "answer_3": "Makes You Sleepy", "answer_4": "Stops Hunger Forever", "right_answer": "Boosts Energy" },
+  { "title": "Which Habit Improves Mental Health", "answer_1": "Isolation", "answer_2": "Social Interaction", "answer_3": "Overwork", "answer_4": "Ignoring Feelings", "right_answer": "Social Interaction" },
+  { "title": "Why Do People Make To-Do Lists", "answer_1": "Waste Time", "answer_2": "Organize Tasks", "answer_3": "Avoid Work", "answer_4": "Feel Busy", "right_answer": "Organize Tasks" },
+  { "title": "What Improves Sleep Quality", "answer_1": "Phone Before Bed", "answer_2": "Dark Room", "answer_3": "Late Coffee", "answer_4": "Loud Music", "right_answer": "Dark Room" },
+  { "title": "Which Habit Saves Time", "answer_1": "Planning Ahead", "answer_2": "Last Minute Work", "answer_3": "Distractions", "answer_4": "Random Choices", "right_answer": "Planning Ahead" },
+  { "title": "Why Is Time Management Important", "answer_1": "Reduce Fun", "answer_2": "Increase Efficiency", "answer_3": "Add Stress", "answer_4": "Limit Freedom", "right_answer": "Increase Efficiency" },
+  { "title": "Which Improves Communication", "answer_1": "Interrupting", "answer_2": "Active Listening", "answer_3": "Ignoring Feedback", "answer_4": "Assumptions", "right_answer": "Active Listening" },
+  { "title": "Why Is Exercise Recommended", "answer_1": "Waste Energy", "answer_2": "Improve Health", "answer_3": "Cause Pain", "answer_4": "Reduce Sleep", "right_answer": "Improve Health" },
+  { "title": "Which Habit Improves Confidence", "answer_1": "Avoid Challenges", "answer_2": "Setting Small Goals", "answer_3": "Negative Thinking", "answer_4": "Fear Failure", "right_answer": "Setting Small Goals" },
+  { "title": "What Helps Learning New Skills", "answer_1": "Practice", "answer_2": "Waiting", "answer_3": "Avoid Mistakes", "answer_4": "No Feedback", "right_answer": "Practice" },
+
+  { "title": "Why Is Routine Helpful", "answer_1": "Limits Creativity", "answer_2": "Creates Stability", "answer_3": "Increases Stress", "answer_4": "Wastes Time", "right_answer": "Creates Stability" },
+  { "title": "Which Habit Improves Decision Making", "answer_1": "Rushing", "answer_2": "Thinking Calmly", "answer_3": "Ignoring Facts", "answer_4": "Guessing", "right_answer": "Thinking Calmly" },
+  { "title": "Why Do People Take Breaks", "answer_1": "Avoid Work", "answer_2": "Refresh Mind", "answer_3": "Lose Focus", "answer_4": "Waste Time", "right_answer": "Refresh Mind" },
+  { "title": "Which Habit Improves Relationships", "answer_1": "Honest Communication", "answer_2": "Silence", "answer_3": "Assumptions", "answer_4": "Avoidance", "right_answer": "Honest Communication" },
+  { "title": "Why Is Self-Discipline Important", "answer_1": "Control Others", "answer_2": "Achieve Goals", "answer_3": "Reduce Freedom", "answer_4": "Increase Stress", "right_answer": "Achieve Goals" },
+  { "title": "Which Habit Improves Focus At Work", "answer_1": "Notifications", "answer_2": "Task Prioritization", "answer_3": "Multitasking", "answer_4": "Noise", "right_answer": "Task Prioritization" },
+  { "title": "Why Is Reading Useful", "answer_1": "Waste Time", "answer_2": "Gain Knowledge", "answer_3": "Reduce Memory", "answer_4": "Increase Stress", "right_answer": "Gain Knowledge" },
+  { "title": "Which Habit Helps Personal Growth", "answer_1": "Self Reflection", "answer_2": "Blaming Others", "answer_3": "Avoid Feedback", "answer_4": "Ignoring Mistakes", "right_answer": "Self Reflection" },
+  { "title": "Why Is Patience Important", "answer_1": "Slow Progress", "answer_2": "Better Decisions", "answer_3": "Avoid Success", "answer_4": "Waste Time", "right_answer": "Better Decisions" }
+]

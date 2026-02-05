@@ -1,0 +1,33 @@
+[
+  { "title": "What Does A Director Do", "answer_1": "Act In Movie", "answer_2": "Guide Actors And Story", "answer_3": "Sell Tickets", "answer_4": "Edit Sound Only", "right_answer": "Guide Actors And Story" },
+  { "title": "Which Genre Focuses On Fear", "answer_1": "Comedy", "answer_2": "Drama", "answer_3": "Horror", "answer_4": "Romance", "right_answer": "Horror" },
+  { "title": "What Is A Movie Sequel", "answer_1": "Remake", "answer_2": "Continuation Of Story", "answer_3": "Trailer", "answer_4": "Short Film", "right_answer": "Continuation Of Story" },
+  { "title": "Which Genre Often Uses Futuristic Technology", "answer_1": "Fantasy", "answer_2": "Sci-Fi", "answer_3": "Drama", "answer_4": "Romance", "right_answer": "Sci-Fi" },
+  { "title": "Who Writes The Movie Script", "answer_1": "Director", "answer_2": "Producer", "answer_3": "Screenwriter", "answer_4": "Actor", "right_answer": "Screenwriter" },
+  { "title": "Which Movie Element Sets Mood", "answer_1": "Lighting", "answer_2": "Tickets", "answer_3": "Posters", "answer_4": "Seats", "right_answer": "Lighting" },
+  { "title": "What Is A Protagonist", "answer_1": "Main Character", "answer_2": "Villain", "answer_3": "Side Character", "answer_4": "Narrator", "right_answer": "Main Character" },
+  { "title": "Which Genre Focuses On Love", "answer_1": "Action", "answer_2": "Romance", "answer_3": "Horror", "answer_4": "Thriller", "right_answer": "Romance" },
+  { "title": "What Is Movie Editing", "answer_1": "Writing Script", "answer_2": "Arranging Scenes", "answer_3": "Acting", "answer_4": "Marketing", "right_answer": "Arranging Scenes" },
+  { "title": "Which Genre Uses Suspense And Mystery", "answer_1": "Comedy", "answer_2": "Thriller", "answer_3": "Fantasy", "answer_4": "Animation", "right_answer": "Thriller" },
+
+  { "title": "What Does CGI Stand For", "answer_1": "Computer Graphic Image", "answer_2": "Computer Generated Imagery", "answer_3": "Creative Graphic Interface", "answer_4": "Cinema Graphic Idea", "right_answer": "Computer Generated Imagery" },
+  { "title": "What Is A Movie Trailer", "answer_1": "Full Movie", "answer_2": "Short Preview", "answer_3": "Behind Scenes", "answer_4": "Interview", "right_answer": "Short Preview" },
+  { "title": "Which Genre Is Family Friendly", "answer_1": "Horror", "answer_2": "Animation", "answer_3": "Thriller", "answer_4": "Crime", "right_answer": "Animation" },
+  { "title": "What Is A Villain", "answer_1": "Hero", "answer_2": "Main Enemy", "answer_3": "Narrator", "answer_4": "Director", "right_answer": "Main Enemy" },
+  { "title": "Which Role Chooses Actors", "answer_1": "Editor", "answer_2": "Casting Director", "answer_3": "Writer", "answer_4": "Composer", "right_answer": "Casting Director" },
+  { "title": "Which Genre Is Based On Real Events", "answer_1": "Fantasy", "answer_2": "Biography", "answer_3": "Sci-Fi", "answer_4": "Animation", "right_answer": "Biography" },
+  { "title": "What Is A Soundtrack", "answer_1": "Dialogue Only", "answer_2": "Background Music", "answer_3": "Script", "answer_4": "Editing Tool", "right_answer": "Background Music" },
+  { "title": "Which Genre Focuses On Crime", "answer_1": "Romance", "answer_2": "Crime", "answer_3": "Fantasy", "answer_4": "Animation", "right_answer": "Crime" },
+  { "title": "What Is A Plot Twist", "answer_1": "Ending", "answer_2": "Unexpected Change", "answer_3": "Introduction", "answer_4": "Trailer", "right_answer": "Unexpected Change" },
+  { "title": "Which Genre Has Superheroes", "answer_1": "Drama", "answer_2": "Action", "answer_3": "Documentary", "answer_4": "Romance", "right_answer": "Action" },
+
+  { "title": "What Is A Documentary", "answer_1": "Fiction Movie", "answer_2": "Based On Reality", "answer_3": "Animated Film", "answer_4": "Fantasy Story", "right_answer": "Based On Reality" },
+  { "title": "Which Element Shows Time And Place", "answer_1": "Setting", "answer_2": "Dialogue", "answer_3": "Music", "answer_4": "Costume", "right_answer": "Setting" },
+  { "title": "What Is Character Development", "answer_1": "Costume Design", "answer_2": "Character Growth", "answer_3": "Sound Editing", "answer_4": "Scene Cutting", "right_answer": "Character Growth" },
+  { "title": "Which Genre Is Light And Funny", "answer_1": "Horror", "answer_2": "Comedy", "answer_3": "Thriller", "answer_4": "Drama", "right_answer": "Comedy" },
+  { "title": "What Is A Movie Franchise", "answer_1": "Single Film", "answer_2": "Series Of Movies", "answer_3": "Short Film", "answer_4": "Trailer", "right_answer": "Series Of Movies" },
+  { "title": "Which Genre Uses Magic Worlds", "answer_1": "Fantasy", "answer_2": "Crime", "answer_3": "Biography", "answer_4": "Drama", "right_answer": "Fantasy" },
+  { "title": "What Is Cinematography", "answer_1": "Acting Style", "answer_2": "Camera Work", "answer_3": "Script Writing", "answer_4": "Sound Mixing", "right_answer": "Camera Work" },
+  { "title": "Which Genre Focuses On Investigation", "answer_1": "Mystery", "answer_2": "Romance", "answer_3": "Comedy", "answer_4": "Animation", "right_answer": "Mystery" },
+  { "title": "What Is A Movie Rating", "answer_1": "Story Quality", "answer_2": "Age Suitability", "answer_3": "Actor Fame", "answer_4": "Budget Size", "right_answer": "Age Suitability" }
+]

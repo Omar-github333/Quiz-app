@@ -1,0 +1,236 @@
+[
+  {
+    "title": "Where Did The Ancient Egyptians Live",
+    "answer_1": "Near The Nile River",
+    "answer_2": "In The Desert",
+    "answer_3": "On Mountains",
+    "answer_4": "Near The Sea",
+    "right_answer": "Near The Nile River"
+  },
+  {
+    "title": "Who Was The First President Of The United States",
+    "answer_1": "Abraham Lincoln",
+    "answer_2": "George Washington",
+    "answer_3": "Thomas Jefferson",
+    "answer_4": "John Adams",
+    "right_answer": "George Washington"
+  },
+  {
+    "title": "Which Civilization Built The Pyramids",
+    "answer_1": "Romans",
+    "answer_2": "Greeks",
+    "answer_3": "Egyptians",
+    "answer_4": "Persians",
+    "right_answer": "Egyptians"
+  },
+  {
+    "title": "Who Was Known As The Father Of History",
+    "answer_1": "Plato",
+    "answer_2": "Aristotle",
+    "answer_3": "Herodotus",
+    "answer_4": "Socrates",
+    "right_answer": "Herodotus"
+  },
+  {
+    "title": "Which Empire Built The Colosseum",
+    "answer_1": "Greek Empire",
+    "answer_2": "Roman Empire",
+    "answer_3": "Persian Empire",
+    "answer_4": "Ottoman Empire",
+    "right_answer": "Roman Empire"
+  },
+  {
+    "title": "Where Did The Olympic Games Originate",
+    "answer_1": "Rome",
+    "answer_2": "Egypt",
+    "answer_3": "Greece",
+    "answer_4": "China",
+    "right_answer": "Greece"
+  },
+  {
+    "title": "Who Discovered America In 1492",
+    "answer_1": "Marco Polo",
+    "answer_2": "Christopher Columbus",
+    "answer_3": "Vasco da Gama",
+    "answer_4": "Magellan",
+    "right_answer": "Christopher Columbus"
+  },
+  {
+    "title": "Which Wall Was Built In China For Defense",
+    "answer_1": "Berlin Wall",
+    "answer_2": "Great Wall",
+    "answer_3": "Iron Wall",
+    "answer_4": "Stone Wall",
+    "right_answer": "Great Wall"
+  },
+  {
+    "title": "Which War Ended In 1945",
+    "answer_1": "World War I",
+    "answer_2": "Cold War",
+    "answer_3": "World War II",
+    "answer_4": "Vietnam War",
+    "right_answer": "World War II"
+  },
+  {
+    "title": "Who Was The First Man To Walk On The Moon",
+    "answer_1": "Buzz Aldrin",
+    "answer_2": "Neil Armstrong",
+    "answer_3": "Yuri Gagarin",
+    "answer_4": "Michael Collins",
+    "right_answer": "Neil Armstrong"
+  },
+
+  {
+    "title": "Which Country Was Ruled By Pharaohs",
+    "answer_1": "Greece",
+    "answer_2": "Rome",
+    "answer_3": "Egypt",
+    "answer_4": "China",
+    "right_answer": "Egypt"
+  },
+  {
+    "title": "What Writing System Did Ancient Egyptians Use",
+    "answer_1": "Alphabet",
+    "answer_2": "Cuneiform",
+    "answer_3": "Hieroglyphs",
+    "answer_4": "Symbols",
+    "right_answer": "Hieroglyphs"
+  },
+  {
+    "title": "Who Was Julius Caesar",
+    "answer_1": "Greek Philosopher",
+    "answer_2": "Roman Leader",
+    "answer_3": "Egyptian King",
+    "answer_4": "Persian Soldier",
+    "right_answer": "Roman Leader"
+  },
+  {
+    "title": "Which Empire Was Known For Roads",
+    "answer_1": "Greek",
+    "answer_2": "Roman",
+    "answer_3": "Egyptian",
+    "answer_4": "Chinese",
+    "right_answer": "Roman"
+  },
+  {
+    "title": "What Was The Main Language Of Ancient Rome",
+    "answer_1": "Greek",
+    "answer_2": "Latin",
+    "answer_3": "English",
+    "answer_4": "Arabic",
+    "right_answer": "Latin"
+  },
+  {
+    "title": "Who Was Napoleon Bonaparte",
+    "answer_1": "French Leader",
+    "answer_2": "British King",
+    "answer_3": "Roman Emperor",
+    "answer_4": "German General",
+    "right_answer": "French Leader"
+  },
+  {
+    "title": "Which Continent Is Known As The Cradle Of Civilization",
+    "answer_1": "Europe",
+    "answer_2": "Asia",
+    "answer_3": "Africa",
+    "answer_4": "America",
+    "right_answer": "Africa"
+  },
+  {
+    "title": "Which Empire Used Samurai Warriors",
+    "answer_1": "Chinese",
+    "answer_2": "Japanese",
+    "answer_3": "Mongol",
+    "answer_4": "Korean",
+    "right_answer": "Japanese"
+  },
+  {
+    "title": "Who Invented Printing Press",
+    "answer_1": "Isaac Newton",
+    "answer_2": "Galileo",
+    "answer_3": "Johannes Gutenberg",
+    "answer_4": "Einstein",
+    "right_answer": "Johannes Gutenberg"
+  },
+  {
+    "title": "Which War Was Between North And South USA",
+    "answer_1": "Civil War",
+    "answer_2": "World War I",
+    "answer_3": "Cold War",
+    "answer_4": "Revolutionary War",
+    "right_answer": "Civil War"
+  },
+
+  {
+    "title": "Which Country Built Machu Picchu",
+    "answer_1": "Aztec",
+    "answer_2": "Inca",
+    "answer_3": "Maya",
+    "answer_4": "Roman",
+    "right_answer": "Inca"
+  },
+  {
+    "title": "Who Was Cleopatra",
+    "answer_1": "Roman Queen",
+    "answer_2": "Greek Goddess",
+    "answer_3": "Egyptian Queen",
+    "answer_4": "Persian Leader",
+    "right_answer": "Egyptian Queen"
+  },
+  {
+    "title": "Which Empire Was Ruled By Genghis Khan",
+    "answer_1": "Roman",
+    "answer_2": "Mongol",
+    "answer_3": "Ottoman",
+    "answer_4": "Persian",
+    "right_answer": "Mongol"
+  },
+  {
+    "title": "What Was The Capital Of The Roman Empire",
+    "answer_1": "Athens",
+    "answer_2": "Rome",
+    "answer_3": "Paris",
+    "answer_4": "Istanbul",
+    "right_answer": "Rome"
+  },
+  {
+    "title": "Which Ancient Civilization Was In Mesopotamia",
+    "answer_1": "Maya",
+    "answer_2": "Sumerian",
+    "answer_3": "Inca",
+    "answer_4": "Roman",
+    "right_answer": "Sumerian"
+  },
+  {
+    "title": "Who Was Known As The Maid Of Orleans",
+    "answer_1": "Marie Curie",
+    "answer_2": "Joan of Arc",
+    "answer_3": "Queen Victoria",
+    "answer_4": "Cleopatra",
+    "right_answer": "Joan of Arc"
+  },
+  {
+    "title": "Which Empire Built Hagia Sophia",
+    "answer_1": "Roman",
+    "answer_2": "Byzantine",
+    "answer_3": "Ottoman",
+    "answer_4": "Greek",
+    "right_answer": "Byzantine"
+  },
+  {
+    "title": "Which Country Started The Renaissance",
+    "answer_1": "France",
+    "answer_2": "Italy",
+    "answer_3": "Germany",
+    "answer_4": "England",
+    "right_answer": "Italy"
+  },
+  {
+    "title": "Who Was The Leader Of Nazi Germany",
+    "answer_1": "Stalin",
+    "answer_2": "Hitler",
+    "answer_3": "Churchill",
+    "answer_4": "Mussolini",
+    "right_answer": "Hitler"
+  }
+]
